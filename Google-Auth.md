@@ -30,3 +30,6 @@ export { handler as GET, handler as POST };
 
 3. 프로젝트 명 입력 -> `대시보드` 클릭 -> `API 개요로 이동` 클릭 -> `OAuth 동의 화면` 클릭 -> `외부` 클릭 -> 앱 이름, 사용자 지원 이메일 입력.
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/bd7a9847-77c1-4702-b22a-de5ac093cf78)
+
+4. 사용자 인증 정보 -> 사용자 인증 정보 만들기 -> OAuth 클라이언트 ID -> 애플리케이션 유형 선택 -> 이름 입력 -> 클라이언트 ID, 클라이언트 보안 비밀번호 복사. <br />
+   <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/64537108-de8d-4d9d-9792-7c8ef250d4c6" width="900" height="auto"> 
