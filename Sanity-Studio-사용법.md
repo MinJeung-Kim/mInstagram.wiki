@@ -29,3 +29,5 @@ export default {
   }
 }
 ```
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/70706e14-9792-4944-8190-d1d0d8bf73ae)
+
