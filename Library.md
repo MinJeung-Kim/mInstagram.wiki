@@ -35,3 +35,13 @@ export default function App({
   )
 }
 ```
+
+## [Spinners](https://www.davidhu.io/react-spinners/)
+- UI 라이브러리
+- 스토리북으로 되어있음.
+
+## [Timeago.js](https://github.com/hustcc/timeago.js)
+- 상대적인 시간
+
+## [React Multi Carousel](https://github.com/YIZHUANG/react-multi-carousel)
+- 수평으로 스크롤링을 간편하게 구현할 수 있음.
