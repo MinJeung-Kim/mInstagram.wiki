@@ -48,8 +48,9 @@ sanity help - to explore the CLI manual
 ? We have an excellent developer community, would you like us to send you an invitation to join? No
 ```
 <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/7266c292-f962-495f-9be8-a7cf4e77b6ce" width="300" height="auto"> 
+<br />
 
-#### 스키마 정의 
+#### [스키마 정의 ](https://www.sanity.io/docs/schema-types)
 
 ```ts
 // sanity-studio/schemas/index.ts
