@@ -21,3 +21,12 @@ export const authOptions: NextAuthOptions = {
 const handler = NextAuth(authOptions);
 export { handler as GET, handler as POST };
 ```
+
+#### Google login 계정 생성 방법
+1. https://console.cloud.google.com/ 접속.
+2. 상단 프로젝트 선택 -> `새 프로젝트` 클릭. <br />
+  
+   <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/675e3e66-f8c4-4870-b5a3-18087d4ac95a" width="800" height="auto">
+
+3. 프로젝트 명 입력 -> `대시보드` 클릭 -> `API 개요로 이동` 클릭 -> `OAuth 동의 화면` 클릭 -> `외부` 클릭 -> 앱 이름, 사용자 지원 이메일 입력.
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/bd7a9847-77c1-4702-b22a-de5ac093cf78)
