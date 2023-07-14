@@ -104,3 +104,5 @@ export default {
 }
 
 ```
+<img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/62baaedf-1573-4256-9560-e863570c9dce" width="550" height="auto"> 
+<br /> 
