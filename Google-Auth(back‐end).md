@@ -36,3 +36,21 @@ export { handler as GET, handler as POST };
 
 5. URI 추가 나중에 배포된 url로 수정✨
 <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/d5024517-2ad7-40ce-8e01-650b0a4c1b7d" width="600" height="auto">  
+<br />
+
+## [로그인/로그아웃](https://next-auth.js.org/configuration/providers/oauth)
+```ts
+// ./context/AuthContext.tsx
+
+"use client";
+import { SessionProvider } from "next-auth/react";
+
+type Props = {
+  children: React.ReactNode;
+};
+
+export default function AuthContext({ children }: Props) {
+    // 로그인한 사용자의 상태를 가지고 있는 context
+  return <SessionProvider>{children}</SessionProvider>;
+}
+```
