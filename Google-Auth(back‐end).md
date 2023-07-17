@@ -39,6 +39,7 @@ export { handler as GET, handler as POST };
 <br />
 
 ## [로그인/로그아웃](https://next-auth.js.org/configuration/providers/oauth)
+#### contextAPI 셋팅
 ```ts
 // ./context/AuthContext.tsx
 
@@ -54,3 +55,44 @@ export default function AuthContext({ children }: Props) {
   return <SessionProvider>{children}</SessionProvider>;
 }
 ```
+```ts
+// ./app/layout.tsx
+...
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en" className={openSans.className}>
+      <body className="w-full max-w-screen-xl overflow-auto mx-auto">
+        <AuthContext>
+          <header className="sticky top-0 bg-white z-10 border-b">
+            <Navbar />
+          </header>
+          <main>{children}</main>
+        </AuthContext>
+      </body>
+    </html>
+  );
+}
+```
+
+#### Warrying 
+- 배포전, .env.local에 설정.
+- 배포시, 배포하는 환경 변수에 설정.
+
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/fb052eee-7bef-4b0e-9d59-80acac1b16e2)
+
+#### [Strong Password Generator](https://www.strongpasswordgenerator.org/)
+
+```local
+// .env.local
+...
+NEXTAUTH_URL=http://localhost:3000
+NEXTAUTH_SECRET=Jp1MFTrvdWIY67jarXD6zv54k61S
+```
+<img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/130e1d73-9446-4033-ae05-4aac1aef9470" width="500" height="auto">   
+
+
