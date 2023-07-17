@@ -33,3 +33,6 @@ export { handler as GET, handler as POST };
 
 4. 사용자 인증 정보 -> 사용자 인증 정보 만들기 -> OAuth 클라이언트 ID -> 애플리케이션 유형 선택 -> 이름 입력 -> 클라이언트 ID, 클라이언트 보안 비밀번호 복사. <br />
    <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/64537108-de8d-4d9d-9792-7c8ef250d4c6" width="900" height="auto"> 
+
+5. URI 추가 나중에 배포된 url로 수정✨
+<img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/d5024517-2ad7-40ce-8e01-650b0a4c1b7d" width="600" height="auto">  
