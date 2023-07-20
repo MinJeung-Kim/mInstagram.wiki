@@ -19,7 +19,7 @@ function Profile() {
 ```
 
 ## [NextAuth.js](https://next-auth.js.org/)
-- 사용자 로그인을 위한 라이브러리
+- 사용자 로그인을 위한 full-stack 라이브러리
 - 양방향 지원.
 - 서버라우터, 미들웨어, forn-end까지 구현 가능.
 ```ts
