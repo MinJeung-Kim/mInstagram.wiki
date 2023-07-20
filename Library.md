@@ -44,7 +44,7 @@ export default function App({
 
 ### Client
 - 로그인한 사용자의 정보 확인을 위한 `useSession Hook` 제공.
-- 
+- login, logout 함수 제공.
 
 
 ## [Spinners](https://www.davidhu.io/react-spinners/)
