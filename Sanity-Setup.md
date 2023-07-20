@@ -102,6 +102,11 @@ export default {
     
   ],
 }
+```
+#### 실행
+```bash
+$ cd sanity-studio
+$ npm run dev
 
 ```
 <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/62baaedf-1573-4256-9560-e863570c9dce" width="550" height="auto"> 
