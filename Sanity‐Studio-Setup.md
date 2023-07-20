@@ -1,4 +1,4 @@
-## [Sanity Setup](https://www.sanity.io/docs/getting-started-with-sanity)
+## [Sanity-Studio Setup](https://www.sanity.io/docs/getting-started-with-sanity)
 
 #### Getting started
 
