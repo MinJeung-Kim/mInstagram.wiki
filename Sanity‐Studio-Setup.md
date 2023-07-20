@@ -51,6 +51,7 @@ sanity help - to explore the CLI manual
 <br />
 
 #### [스키마 정의 ](https://www.sanity.io/docs/schema-types)
+- 클라우드 상에 저장할 데이터가 어떤 형태인지, 어떤 문서들이 있는지 정의.
 
 ```ts
 // sanity-studio/schemas/index.ts
