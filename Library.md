@@ -19,7 +19,7 @@ function Profile() {
 ```
 
 ## [NextAuth.js](https://next-auth.js.org/)
-- 사용자 로그인을 위한 full-stack 라이브러리
+- 사용자 로그인을 위한 `full-stack` 라이브러리
 - 양방향 지원.
 - 서버라우터, 미들웨어, forn-end까지 구현 가능.
 ```ts
@@ -35,6 +35,17 @@ export default function App({
   )
 }
 ```
+
+### Server
+- Dynamic Route 설정 <br />
+   - ` ./app/api/auth/[...nextauth]/route.ts `
+   - 서버상에서 로그인에 관련된 다양한 API를 처리해주기 위해서 설정.
+   - 자체적으로 서버상에서 필요한 다양한 API를 자동으로 구현해줌.
+
+### Client
+- 로그인한 사용자의 정보 확인을 위한 `useSession Hook` 제공.
+- 
+
 
 ## [Spinners](https://www.davidhu.io/react-spinners/)
 - UI 라이브러리
