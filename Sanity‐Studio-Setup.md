@@ -1,4 +1,6 @@
 ## [Sanity-Studio Setup](https://www.sanity.io/docs/getting-started-with-sanity)
+- 클라우드상의 데이터를 읽고, 수정하고 관리할 수 있는 UI.
+- 웹 어플리케이션이기 때문에 커스텀이 가능.
 
 #### Getting started
 
