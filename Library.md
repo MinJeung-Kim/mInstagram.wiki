@@ -54,6 +54,9 @@ export default function App({
 ## [Spinners](https://www.davidhu.io/react-spinners/)
 - UI 라이브러리
 - 스토리북으로 되어있음.
+```bash
+$ npm i react-spinners
+```
 
 ## [Timeago.js](https://github.com/hustcc/timeago.js)
 - 상대적인 시간
