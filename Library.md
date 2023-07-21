@@ -6,6 +6,10 @@
 - SWR 패턴 
    - HTTP cache전략 중 하나.
    - 우선 빠르게 캐시된 데이터를 보내준 후 다시 fetch 요청을 하고 신선한 데이터가 오면 신선한 데이터를 보여줌
+```bash
+$ npm i swr
+```
+
 ```ts
 import useSWR from 'swr'
  
