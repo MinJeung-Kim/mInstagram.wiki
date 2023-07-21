@@ -5,7 +5,7 @@
 - `정확한 정보 묘사`하기 좋고 조인쿼리가 가능.
 - 사용자가 원하는 field를 작성 가능.
 
-#### 문법
+#### [문법](https://www.sanity.io/docs/how-queries-work)
 ```ts
 // *[ 조건식 ]
 *[_type == 'movie' && releaseYear >= 1979] 
