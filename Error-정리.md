@@ -54,3 +54,8 @@ export default function PostList() {
   );
 }
 ```
+<br />
+<br />
+
+## ⚠️Warning: Priority Image
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/46f73a2d-7a6d-4c64-abc6-8a155a7717e3)
