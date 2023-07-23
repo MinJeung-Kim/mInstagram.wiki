@@ -59,3 +59,35 @@ export default function PostList() {
 
 ## ⚠️Warning: Priority Image
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/46f73a2d-7a6d-4c64-abc6-8a155a7717e3)
+#### 💩원인
+- 사용자가 제일 먼저 보는 이미지에 priority옵션이 빠져있음.
+
+#### ✨해결
+```ts
+// ./components/PostListCard.tsx
+
+...
+
+type Props = {
+  post: SimplePost;
+  priority?: boolean
+};
+
+export default function PostListCard({ post, priority = false }: Props) {
+  const { username, userImage, image, text, createdAt, likes } = post;
+  return (
+    <article className="rounded-lg shadow-md border border-gray-200">
+      ...
+      <Image
+        className="w-full object-cover aspect-square"
+        src={image}
+        alt={`photo by ${username}`}
+        width={500}
+        height={500}
+        priority={priority}
+      />
+      ...
+    </article>
+  );
+}
+```
