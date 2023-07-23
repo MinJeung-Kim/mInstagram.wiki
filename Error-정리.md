@@ -5,6 +5,7 @@
 - 서버상에서 렌더링한 ui와 클라이언트에서 하이드레이션이 발생한 다음에 보여지는 style이 매칭되지 않아서 발생.
 
 #### ✨해결
+- Next.js에서 내부적으로 정적으로 만들수 있는 페이지를 정적으로 만들어두기때문에 dynamic하게 import 할 수 있도록 수정.
 
 ```ts
 // ./components/ui/GridSpinner.tsx
@@ -43,7 +44,7 @@ export default function PostList() {
   return (
     <section>
       {loading && (
-        <div className="text-center mt-32">
+        <div className="text-center mt-32"> 
           <GridSpinner color="red" />
         </div>
       )}
