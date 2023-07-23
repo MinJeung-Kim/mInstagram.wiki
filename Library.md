@@ -75,3 +75,6 @@ export function parseDate(date: string) {
 
 ## [React Multi Carousel](https://github.com/YIZHUANG/react-multi-carousel)
 - 수평으로 스크롤링을 간편하게 구현할 수 있음.
+```bash
+$ npm i react-multi-carousel
+```
