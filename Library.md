@@ -59,7 +59,19 @@ $ npm i react-spinners
 ```
 
 ## [Timeago.js](https://github.com/hustcc/timeago.js)
-- 상대적인 시간
+- 상대적인 시간을 구함
+```bash
+$ npm i timeago.js
+```
+```ts
+// ./util/date.ts
+
+import { format } from "timeago.js";
+
+export function parseDate(date: string) {
+  return format(date);
+}
+```
 
 ## [React Multi Carousel](https://github.com/YIZHUANG/react-multi-carousel)
 - 수평으로 스크롤링을 간편하게 구현할 수 있음.
