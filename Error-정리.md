@@ -91,3 +91,30 @@ export default function PostListCard({ post, priority = false }: Props) {
   );
 }
 ```
+```ts
+// ./components/PostList.tsx
+
+"use client";
+...
+
+export default function PostList() {
+  ...
+
+  return (
+    <section>
+      ...
+      {posts && (
+        <ul>
+          {posts &&
+            posts.map((post, index) => (
+              <li key={post.id} className="mb-4">
+                // 첫번째, 두번째 이미지만 true
+               // 나머지는 스크롤될때 보여줌.
+                <PostListCard post={post} priority={index < 2} />
+              </li>
+            ))}
+        </ul>
+      )}
+    </section>
+  );
+}
