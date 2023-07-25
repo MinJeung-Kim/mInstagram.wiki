@@ -19,7 +19,7 @@
      return searchUsers().then((data) => NextResponse.json(data));
    }
    ```
-- 해결
+- ✨해결
 
    **`force-dynamic`: Force dynamic rendering and dynamic data fetching of a layout or page by disabling all caching of `fetch` requests and always revalidating. This option is equivalent to:**
 
