@@ -27,5 +27,5 @@
    - Setting the option of every `fetch()` request in a layout or page to `{ cache: 'no-store', next: { revalidate: 0 } }`.
    - Setting the segment config to `export const fetchCache = 'force-no-store'`
  
-![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/68d42dc6-ebef-4427-9dba-b5ce9efcce62)
-![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/306142f5-a36e-49cb-8e3c-8e1036865163)
+   ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/68d42dc6-ebef-4427-9dba-b5ce9efcce62)
+   ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/306142f5-a36e-49cb-8e3c-8e1036865163)
