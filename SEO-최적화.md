@@ -16,13 +16,5 @@ export const metadata: Metadata = {
   description: "mInstagram Photos",
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    ...
-  );
-}
+...
 ```
