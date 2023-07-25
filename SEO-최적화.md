@@ -44,17 +44,32 @@ export default function SearchPage() {
 ```ts
 // ./app/user/[username]/page.tsx
 
-import { getUserForProfile } from "@/service/user";
-import { Metadata } from "next";
-
 ...
+import { getUserForProfile } from "@/service/user";
+import { Metadata } from "next"; 
+import { cache } from "react";
 
-export async function generateMetadata({ params: { username }, }: Props): Promise<Metadata> 
-{
-  const user = await getUserForProfile(username);
+type Props = { params: { username: string } };
+
+// username이 변경되지 않으면 동일한 사용자에 한에 cache된 데이터를 사용.
+const getUser = cache(async (username: string) => getUserForProfile(username));
+
+export default async function UserPage({ params: { username } }: Props) {
+  const user = await getUser(username);
+  ...
+  return (
+   ...
+  );
+}
+
+export async function generateMetadata({
+  params: { username },
+}: Props): Promise<Metadata> {
+  const user = await getUser(username);
   return {
     title: `${user?.name}(@${user?.username}) • mInstagram Photos`,
     description: `${user?.name}'s all mInstagram posts`,
   };
 }
+
 ```
