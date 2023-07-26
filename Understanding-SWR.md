@@ -20,4 +20,6 @@
 
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/abf875cf-c34d-4b17-a4f2-7024ee7dd183)
 
-
+참고 : 
+https://moon-ga.github.io/swr/1-what-is-swr/ <br />
+https://swr.vercel.app/ko/docs/advanced/understanding
