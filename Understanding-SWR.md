@@ -18,5 +18,6 @@
 ⑩ isLoading, isValidating = true <br />
 ⑪ data = new value <br />
 
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/abf875cf-c34d-4b17-a4f2-7024ee7dd183)
 
 
