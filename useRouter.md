@@ -52,3 +52,6 @@ export default function FollowButton({ user }: Props) {
   );
 }
 ```
+![chrome_qItsRdYHtu](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/3ba6e831-cc4e-448f-952f-ee8d43b90e76)
+
+
