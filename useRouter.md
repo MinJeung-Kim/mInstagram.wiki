@@ -8,6 +8,7 @@
 ![chrome_0gsnnBLOE6](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/b48a2368-4d40-48a6-a59c-690d8e2924e9)
 
 ### ✨해결
+- SSR 페이지 업데이트
 - [useTransition](https://react.dev/reference/react/useTransition)
 ```ts
 "use client";
