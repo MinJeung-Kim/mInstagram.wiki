@@ -1,6 +1,12 @@
 ## ⁉️ What's Prop Drilling
 - props를 React Component 트리를 거치며 하위 컴포넌트로 데이터를 전달하는 과정
 
-### 🐞버그 발생
+### 🐞 버그 발생
 - 사용자 페이지의 `PostGrid`의 `post`는 **좋아요 버튼 기능이 안됨.**
 <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/4e3ac9e2-3ac5-478a-a952-78460fc2dbd4" width="60%" height="auto"> 
+
+### 💩 원인
+- like를 업데이트하면 api post를 업데이트하는데 홈에있는 api post는 전체적으로 업데이트 되지만, 개별적인 swr 캐시키를 가지고 있기때문에 동기화가 안됨.
+- 홈 → `/api/posts`
+- 사용자 페이지 → `/api/users/${username}/${query}`
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/11806e39-8dd1-4c94-8460-009e05c6a4ea)
