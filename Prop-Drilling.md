@@ -12,4 +12,5 @@
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/11806e39-8dd1-4c94-8460-009e05c6a4ea)
 
 ### ✨ 해결
+- `custom hook`에서 제공해주는 `usePosts()`를 사용해서 `cacheKey`를 받아오도록 수정.
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/c38fe2b9-5583-4bdd-b344-5d48048c7a35)
