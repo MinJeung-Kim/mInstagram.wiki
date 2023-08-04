@@ -12,6 +12,8 @@
 - [useTransition](https://react.dev/reference/react/useTransition)
 
 ```ts
+// ./components/FollowButton.tsx
+
 "use client";
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
