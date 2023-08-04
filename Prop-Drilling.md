@@ -10,3 +10,6 @@
 - 홈 → `/api/posts`
 - 사용자 페이지 → `/api/users/${username}/${query}`
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/11806e39-8dd1-4c94-8460-009e05c6a4ea)
+
+### ✨ 해결
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/c38fe2b9-5583-4bdd-b344-5d48048c7a35)
