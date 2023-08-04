@@ -1,5 +1,4 @@
-## [useRouter()](https://nextjs.org/docs/app/api-reference/functions/use-router#userouter)
-- `router.refresh()`: Refresh the current route. Making a new request to the server, re-fetching data requests, and re-rendering Server Components. The client will merge the updated React Server Component payload without losing unaffected client-side React (e.g. `useState`) or browser state (e.g. scroll position).
+## CSR → SSR 페이지 업데이트 
 
 ### 💩원인
 - 버튼은 `CSR`이 되어서 실시간으로 cash가 업데이트되지만, `followers`와 `following`의 숫자는 변경되지 않는다.
@@ -8,8 +7,10 @@
 ![chrome_0gsnnBLOE6](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/b48a2368-4d40-48a6-a59c-690d8e2924e9)
 
 ### ✨해결
-- SSR 페이지 업데이트
+### [useRouter()](https://nextjs.org/docs/app/api-reference/functions/use-router#userouter)
+- `router.refresh()`: Refresh the current route. Making a new request to the server, re-fetching data requests, and re-rendering Server Components. The client will merge the updated React Server Component payload without losing unaffected client-side React (e.g. `useState`) or browser state (e.g. scroll position).
 - [useTransition](https://react.dev/reference/react/useTransition)
+
 ```ts
 "use client";
 import { useState, useTransition } from "react";
