@@ -14,3 +14,8 @@
 ### ✨ 해결
 - `custom hook`에서 제공해주는 `usePosts()`를 사용해서 `cacheKey`를 받아오도록 수정.
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/c38fe2b9-5583-4bdd-b344-5d48048c7a35)
+- ⚠️ 위와 같이 수정해도 사용자페이지에서 좋아요 버튼이 동작하지 않는다.
+- save post → `/api/users/focso5/saved`
+- ActionBar → `/api/posts`
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/7682b978-fc52-41ec-8526-ab37602fce11)
+
