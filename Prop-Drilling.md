@@ -18,4 +18,5 @@
 - save post → `/api/users/focso5/saved`
 - ActionBar → `/api/posts`
 ![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/7682b978-fc52-41ec-8526-ab37602fce11)
+- postGrid에서 `cacheKey`를 하위 컴포넌트들에게 전달하여 해결.
 
