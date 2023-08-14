@@ -1,0 +1,13 @@
+## Lighthouse
+### 1. 새 시크릿 창 
+- 기존 브라우저 창에서는 캐시된 데이터가 존재할 수 있으니, 정확한 성능확인을 위해 `새 시크릿 창`으로 측정.
+
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/a432ef08-2a95-42ee-8d8e-73ed9000625e)
+
+### 2. 로그인 전 성능 확인
+<img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/2d46eb5b-a301-45e1-acb8-99747f689008" width="65%" height="auto"> 
+
+### 3. 로그인 후 성능 확인
+- 로그인 후 왼쪽 상단 `+`버튼 클릭해서 다시 성능 확인.
+<img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/62b3dfbd-e205-43ce-8518-f57aed90ae1d" width="65%" height="auto">  
+
