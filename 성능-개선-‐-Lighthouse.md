@@ -14,7 +14,7 @@
 <br />
 
 ### 4. 웹 접근성(Accessibility) 
-#### ⚠️ Buttons do not have an accessible name 개선
+#### ⚠️ Links do not have a discernible name 개선
 - 각 버튼에 관련된 `component`의 `<Link>`태그와 `<Button>`태그에 `aria-label={title}` 추가.
 <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/1988e880-855a-4ebc-b1c2-cead72c86a68" width="65%" height="auto"> 
 
@@ -70,6 +70,9 @@ export default function ActionBar({ post, children, onComment }: Props) {
 }
 
 ```
+
+#### ⚠️ Buttons do not have an accessible name 개선
+- `<Button>`태그에 `aria-label={title}` 추가.
 ```ts
 // ./components/UserPosts.tsx
 
@@ -114,3 +117,12 @@ export default function UserPosts({ user: { username } }: Props) {
   );
 }
 ```
+
+#### ⚠️ Background and foreground colors do not have a sufficient contrast ratio.
+ 
+- `<button class="font-bold my-2 text-sky-700>` 
+<img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/f4d4cc21-9cda-46b3-a3e1-7d055040ae31" width="60%" height="auto"> 
+
+
+### 5. 결과 확인
+![image](https://github.com/MinJeung-Kim/mInstagram/assets/79193369/f74e20bf-ac3f-4dc0-b54b-6d7487374763)
