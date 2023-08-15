@@ -11,7 +11,10 @@
 - 로그인 후 왼쪽 상단 `+`버튼 클릭해서 다시 성능 확인.
 <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/62b3dfbd-e205-43ce-8518-f57aed90ae1d" width="75%" height="auto">  
 
-- 개선
+<br />
+
+### 4. 웹 접근성(Accessibility) 
+#### ⚠️ Buttons do not have an accessible name 개선
 - `aria-label={title}` 추가.
 ```ts
 // ./components/ui/ToggleButton.tsx
@@ -33,4 +36,34 @@ export default function ToggleButton({
 }
 ```
 ```ts
+// ./components/ActionBar.tsx
+
+...
+
+export default function ActionBar({ post, children, onComment }: Props) {
+  ...
+
+  return (
+    <>
+      <div className="flex justify-between my-2 px-4">
+        <ToggleButton
+          title={liked ? "unlike" : "like"}
+          toggled={liked}
+          onToggle={handleLike}
+          onIcon={<HeartFillIcon />}
+          offIcon={<HeartIcon />}
+        />
+        <ToggleButton
+          title={liked ? "unbookmark" : "bookmark"}
+          toggled={bookmarked}
+          onToggle={handleBookmark}
+          onIcon={<BookmarkFillIcon />}
+          offIcon={<BookmarkIcon />}
+        />
+      </div>
+      ...
+    </>
+  );
+}
+
 ```
