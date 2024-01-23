@@ -4,37 +4,38 @@
 
 #### Getting started
 
-```
+```bash
 $ npm create sanity@latest 
 ...
 
+# ? 로그인 타입:
 ? Login type Google
 
-Opening browser at https://api.sanity.io/v1/auth/login/google?type=token&label=Book3+%2F+Windows&origin=http%3A%2F%2Flocalhost%3A4321%2Fcallback
+...
 
 Login successful
 Good stuff, you're now authenticated. You'll need a project to keep your
 datasets and collaborators safe and snug.
 ✔ Fetching existing projects
-// ? 프로젝트 명:
+# ? 프로젝트 명:
 ? Project name: instagram 
-// ? 기본 데이터 세트 구성 사용
+# ? 기본 데이터 세트 구성 사용
 ? Use the default dataset configuration? Yes
 ✔ Creating dataset
-// ? 이 Next.js 폴더에 Sanity 프로젝트에 대한 구성 파일을 추가하시겠습니까?
+# ? 이 Next.js 폴더에 Sanity 프로젝트에 대한 구성 파일을 추가하시겠습니까?
 ? Would you like to add configuration files for a Sanity project in this Next.js folder? No
-// ? 프로젝트 경로
+# ? 프로젝트 경로
 ? Project output path: .\sanity-studio
-// ? 프로젝트 템플릿 선택 동영상 프로젝트(스키마 + 샘플 데이터)
+# ? 프로젝트 템플릿 선택 동영상 프로젝트(스키마 + 샘플 데이터)
 ? Select project template Movie project (schema + sample data)
-// ? TypeScript를 사용하시겠습니까?
+# ? TypeScript를 사용하시겠습니까?
 ? Do you want to use TypeScript? Yes
-// ? 호스팅된 백엔드의 데이터세트에 공상과학 영화 샘플링 추가
+# ? 호스팅된 백엔드의 데이터세트에 공상과학 영화 샘플링 추가
 ? Add a sampling of sci-fi movies to your dataset on the hosted backend? Yes
 ✔ Bootstrapping files from template
 ✔ Resolving latest module versions
 ✔ Creating default project files
-// ? 종속성 설치에 사용할 패키지 관리자
+# ? 종속성 설치에 사용할 패키지 관리자
 ? Package manager to use for installing dependencies? npm 
 
 Success! Now, use these commands to continue:
@@ -46,7 +47,7 @@ Other helpful commands
 sanity docs - to open the documentation in a browser
 sanity manage - to open the project settings in a browser
 sanity help - to explore the CLI manual
-// ? 훌륭한 개발자 커뮤니티가 있습니다. 가입 초대장을 보내시겠습니까?
+# ? 훌륭한 개발자 커뮤니티가 있습니다. 가입 초대장을 보내시겠습니까?
 ? We have an excellent developer community, would you like us to send you an invitation to join? No
 ```
 <img src="https://github.com/MinJeung-Kim/mInstagram/assets/79193369/7266c292-f962-495f-9be8-a7cf4e77b6ce" width="300" height="auto"> 
